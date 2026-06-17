@@ -1,0 +1,19 @@
+{
+  "name": "whatsapp-ai-service-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp customer-service bot: Node.js/Express + WhatsApp Cloud API + Claude (LLM) with a strict knowledge base and human-callback escalation.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["whatsapp", "chatbot", "claude", "llm", "express", "customer-service", "ai-agent"],
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "axios": "^1.7.7",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1"
+  }
+}

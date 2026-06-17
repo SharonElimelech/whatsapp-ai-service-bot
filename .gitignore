@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Secrets / environment — NEVER commit real values
+.env
+.env.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
